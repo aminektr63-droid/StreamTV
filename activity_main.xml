@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/urlInput" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:hint="Paste your playlist link (M3U / M3U8)" android:inputType="textUri" android:singleLine="true"
+            android:imeOptions="actionGo" android:textColor="#FFFFFF" android:textColorHint="#8892A0" />
+        <Button android:id="@+id/loadBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Load" />
+    </LinearLayout>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="6dp" android:paddingBottom="6dp" android:textColor="#8892A0" android:textSize="14sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/modeCat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Category" />
+        <Button android:id="@+id/modeCountry" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Country" />
+        <Button android:id="@+id/modeGroup" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Playlist groups" />
+    </LinearLayout>
+    <EditText android:id="@+id/searchInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Search channels" android:inputType="text" android:singleLine="true" android:imeOptions="actionSearch"
+        android:textColor="#FFFFFF" android:textColorHint="#8892A0" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:orientation="horizontal" android:paddingTop="8dp">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/groups" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/channels" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2" />
+    </LinearLayout>
+</LinearLayout>
